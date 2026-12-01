@@ -1,9 +1,5 @@
 #For palo alto firewalls
 *.paloaltonetworks.com
-#Apple icloud
-mask.apple-dns.net
-mask.icloud.com
-mask-h2.icloud.com
 #Unifi equipment
 device.svc.ui.com
 trace.svc.ui.com
